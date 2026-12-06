@@ -1,0 +1,10 @@
+# Archivos auxiliares de LaTeX
+*.aux
+*.log
+*.synctex.gz
+# LabVIEW
+*.aliases
+*.lvlps
+# Sistema
+Thumbs.db
+desktop.ini
